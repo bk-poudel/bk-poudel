@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Bibek Poudel
 
 🚀 A robotics enthusiast striving to make technology more **accessible**, **intelligent**, and **impactful**.  
-🌍 I build projects in medical robotics, autonomous navigation, and assistive tech.  
+🌍 I build projects in Robotic Manipulation, Locomotion and Navigation, and Assistive tech.  
 🎓 Pursuing **Computer Engineering** with a **Robotics minor** at **NYU Abu Dhabi**.
 
 ---
