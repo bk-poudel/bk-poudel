@@ -1,61 +1,112 @@
+```markdown
 # 👋 Hi, I'm Bibek Poudel
 
-🚀 A robotics enthusiast striving to make technology more **accessible**, **intelligent**, and **impactful**.  
-🌍 I build projects in Robotic Manipulation, Locomotion and Navigation, and Assistive tech.  
-🎓 Pursuing **Computer Engineering** with a **Robotics minor** at **NYU Abu Dhabi**.
+🚀 Robotics researcher and engineer passionate about building intelligent systems that interact with the physical world.
+
+🎓 I recently completed my degree in **Computer Engineering** with a minor in **Robotics** at **NYU Abu Dhabi** and will be joining the **CLeAR Lab at the National University of Singapore (NUS)**.
+
+🤖 My interests span **robotic manipulation**, **embodied AI**, **robot learning**, and **autonomous systems**, with a focus on bridging simulation and real-world deployment.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🔬 Research Interests
+
+- 🦾 Robot Manipulation and Grasping
+- 🚶 Locomotion and Mobile Robotics
+- 🧠 Robot Learning and Imitation Learning
+- 👁️ Computer Vision for Robotics
+- 🎯 Reinforcement Learning and Control
+- 🤖 Embodied AI and Vision-Language Models
+- 🌍 Assistive and Human-Centered Technologies
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
 
 ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
 ![C++](https://img.shields.io/badge/-C++-333?style=flat&logo=c%2B%2B)
+
+### Robotics & Simulation
+
 ![ROS](https://img.shields.io/badge/-ROS-333?style=flat&logo=ros)
-![MuJoCo](https://img.shields.io/badge/-MuJoCo-333?style=flat&logo=robotframework)
-![NVIDIA Jetson](https://img.shields.io/badge/-JetsonNano-333?style=flat&logo=nvidia)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-333?style=flat&logo=raspberrypi)
+![ROS2](https://img.shields.io/badge/-ROS2-333?style=flat&logo=ros)
+![MuJoCo](https://img.shields.io/badge/-MuJoCo-333?style=flat)
+![Isaac Sim](https://img.shields.io/badge/-Isaac%20Sim-333?style=flat&logo=nvidia)
 ![Linux](https://img.shields.io/badge/-Linux-333?style=flat&logo=linux)
+
+### AI & Computer Vision
+
+![PyTorch](https://img.shields.io/badge/-PyTorch-333?style=flat&logo=pytorch)
 ![OpenCV](https://img.shields.io/badge/-OpenCV-333?style=flat&logo=opencv)
+
+### Hardware
+
+![NVIDIA Jetson](https://img.shields.io/badge/-NVIDIA%20Jetson-333?style=flat&logo=nvidia)
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-333?style=flat&logo=raspberrypi)
+![Arduino](https://img.shields.io/badge/-Arduino-333?style=flat&logo=arduino)
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🕶️ **Smart Goggles for the Visually Impaired**  
-  Real-time object detection and spatial audio feedback for assisted navigation.
+### 🦾 Unitree Z1 Locomanipulation
 
-- 🧠 **Pose Estimation on Hailo-8 Edge AI**  
-  Multi-model inference setup with object and human pose detection on embedded hardware.
+Simulation and real-world manipulation experiments using the Unitree Z1 robotic arm, including grasp planning, motion execution, and perception pipelines.
 
-- 🖨️ **Handheld Bioprinter Prototype**  
-  A low-cost tissue engineering device focused on accessibility in cell delivery.
+### 🤖 Robot Grasping & Manipulation
 
-- 🥚 **Automated Egg Incubator**  
-  Arduino-based smart incubator with full PID-based control loop and sensors.
+Developing grasp generation and control systems using methods such as AnyGrasp, Contact-GraspNet, and learning-based approaches.
 
-- 🦾 **Unitree Z1 Locomanipulation**  
-  Simulation + real hardware tests for arm manipulation and locomotion on the Unitree Z1 robot.
+### 🕶️ Smart Goggles for the Visually Impaired
 
-📌 Explore more of my work here: [My Projects](https://bk-poudel.github.io/#projects)
+An assistive wearable system providing real-time object detection and spatial audio feedback for navigation.
 
----
+### 🖨️ Handheld Bioprinter Prototype
 
-## 📚 What I'm Learning
+A low-cost tissue engineering platform designed to improve accessibility in cell delivery technologies.
 
-- 🧠 Reinforcement Learning for Robotic Control  
-- 🖼️ Vision-Language Models (VLMs) for Embodied AI  
-- 🛠️ ROS 2 + MuJoCo + Franka Emika for high-fidelity simulation  
-- 🦿 Locomanipulation and control for the Unitree Z1  
-- 🎮 NVIDIA Isaac Sim & Isaac Lab for photorealistic simulation  
-- 🤖 Imitation learning pipelines with AgileX Aloha robot datasets  
+### 🥚 Automated Egg Incubator
+
+An Arduino-based incubator featuring sensor fusion and PID control for environmental regulation.
+
+### 🧠 Edge AI Pose Estimation
+
+Multi-model inference pipelines for object detection and human pose estimation on embedded devices.
+
+📌 Explore more projects at: **https://bk-poudel.github.io/#projects**
 
 ---
 
-## 📫 Let's Connect
+## 📚 Currently Exploring
+
+- Reinforcement Learning for Robotics
+- Diffusion and Interpolant Policies
+- Vision-Language Models for Embodied Agents
+- ROS 2 and High-Fidelity Simulation
+- Franka and Mobile Manipulation Platforms
+- Imitation Learning Pipelines
+- NVIDIA Isaac Sim and Isaac Lab
+
+---
+
+## 🔭 Current Work
+
+- Research on robot learning and manipulation at **CLeAR Lab, NUS**
+- Sim-to-real robotic systems
+- Learning-based grasping and control
+- Embodied intelligence
+
+---
+
+## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=flat&logo=linkedin)](https://www.linkedin.com/in/bibek-poudel-731920200/)
+
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bp2376@nyu.edu)
 
 ---
 
-_“Innovation doesn’t have to be grand to be life-changing.”_
+> “Building intelligent machines that can perceive, reason, and interact with the world.”
+```
