@@ -19,7 +19,6 @@
 ## ✨ About Me
 
 - 🎓 Computer Engineering graduate with a minor in **Robotics** from **NYU Abu Dhabi**
-- 🌏 Joining the **CLeAR Lab at the National University of Singapore (NUS)**
 - 🤖 Passionate about **robotic manipulation, embodied AI, robot learning, and autonomous systems**
 - 🦾 Interested in building systems that bridge **simulation and real-world deployment**
 
