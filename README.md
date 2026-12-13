@@ -110,13 +110,11 @@
 ## 🔭 Current Work
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CLeAR%20Lab-NUS-1d4ed8?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sim--to--Real-ec4899?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Manipulation-22c55e?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Embodied%20Intelligence-f97316?style=for-the-badge" />
 </p>
 
-- Research on robot learning and manipulation at **CLeAR Lab, NUS**
 - Sim-to-real robotic systems
 - Learning-based grasping and control
 - Embodied intelligence
